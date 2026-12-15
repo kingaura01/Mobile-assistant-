@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mani Mode M monogram, neon green -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#39FF6A"
+        android:pathData="M28,78 L28,30 L40,30 L54,52 L68,30 L80,30 L80,78 L68,78 L68,48 L54,68 L40,48 L40,78 Z"/>
+</vector>
